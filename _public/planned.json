@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "meldung-abgeben",
+      "component": "designed/MeldungAbgeben",
+      "title": "Meldung abgeben",
+      "endpoints": [
+        {
+          "entity": "umwelt_newsletter",
+          "op": "create",
+          "fields": [
+            "vorname",
+            "nachname",
+            "email",
+            "einwilligung"
+          ]
+        },
+        {
+          "entity": "laerm_und_geruchsmeldung",
+          "op": "create",
+          "fields": [
+            "art",
+            "zeitpunkt",
+            "sekunden",
+            "staerke",
+            "laermquelle",
+            "geruchsart",
+            "beschreibung",
+            "ort",
+            "vorname",
+            "nachname",
+            "email",
+            "newsletter_anmeldung"
+          ],
+          "main": true
+        }
+      ]
+    },
+    {
+      "slug": "meldungen-karte",
+      "component": "designed/MeldungenKarte",
+      "title": "Meldungen karte",
+      "endpoints": [
+        {
+          "entity": "laerm_und_geruchsmeldung",
+          "op": "list",
+          "fields": [
+            "art",
+            "zeitpunkt",
+            "sekunden",
+            "staerke",
+            "ort"
+          ],
+          "scope": "r.v_zeitpunkt >= now() - days(30)",
+          "scope_description": "Datum und Uhrzeit (Pflicht) ab heute - 30 Tage"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "pages": {
+    "en": {
+      "Art": "Type",
+      "Erste Meldung erfassen": "Add first report",
+      "Geruch": "Odor",
+      "Heute neu": "New today",
+      "Karte auf Großbildschirm": "Map on large screen",
+      "Keine Meldungen in den letzten 30 Tagen — die Bürgerinnen und Bürger melden über das öffentliche Formular.": "No reports in the last 30 days — citizens report via the public form.",
+      "Keine Meldungen in den letzten 30 Tagen.": "No reports in the last 30 days.",
+      "Letzte 30 Tage": "Last 30 days",
+      "Lärm": "Noise",
+      "Meldeformular teilen": "Share report form",
+      "Meldung": "Report",
+      "Meldung erfassen": "Add report",
+      "Meldungen nach Art": "Reports by type",
+      "Meldungen nach Stärke": "Reports by intensity",
+      "Neue Meldungen": "New reports",
+      "Noch keine Meldung eingegangen — sobald Bürgerinnen und Bürger melden, erscheinen sie hier auf der Karte.": "No reports received yet — as soon as citizens submit reports, they will appear here on the map.",
+      "QR-Code zum Meldeformular": "QR code for report form",
+      "Stark (4–5)": "Strong (4–5)",
+      "Stärke": "Intensity",
+      "Stärke 1–2": "Intensity 1–2",
+      "Stärke 3": "Intensity 3",
+      "Stärke 4": "Intensity 4",
+      "Stärke 5": "Intensity 5",
+      "Zuletzt: {0} (Stärke {1}) bei {2}, {3}.": "Latest: {0} (intensity {1}) at {2}, {3}.",
+      "Zuletzt: {0} (Stärke {1}), {2}.": "Latest: {0} (intensity {1}), {2}."
+    }
+  },
+  "v": 1
+}
